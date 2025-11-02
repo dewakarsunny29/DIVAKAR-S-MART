@@ -1,0 +1,414 @@
+/* HomeKitchen.css */
+.home-kitchen {
+  padding: 0;
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Banner Styles */
+.home-kitchen-banner {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+  margin-bottom: 30px;
+}
+
+.home-kitchen-banner-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.home-kitchen-banner-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+}
+
+.home-kitchen-banner-text h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.home-kitchen-banner-text p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.home-kitchen-banner-btn {
+  background: #FF5722;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  font-size: 1.1rem;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.home-kitchen-banner-btn:hover {
+  background: #E64A19;
+}
+
+/* Categories Section */
+.categories {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto 40px;
+}
+
+.home-kitchen-section-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.category-item {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+  text-align: center;
+}
+
+.category-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.category-item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.category-item h3 {
+  padding: 15px;
+  margin: 0;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+/* Products Section */
+.home-kitchen-products-section {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.home-kitchen-product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.home-kitchen-product-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.home-kitchen-product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.home-kitchen-image-container {
+  position: relative;
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
+
+.home-kitchen-product-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.home-kitchen-product-card:hover .home-kitchen-product-image {
+  transform: scale(1.05);
+}
+
+.home-kitchen-product-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #E53935;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 15px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.home-kitchen-product-info {
+  padding: 15px;
+}
+
+.home-kitchen-product-rating {
+  margin-bottom: 8px;
+  color: #FFA726;
+}
+
+.home-kitchen-rating-value {
+  margin-left: 5px;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.home-kitchen-product-info h4 {
+  margin: 0 0 8px;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.home-kitchen-product-price {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #E53935;
+  margin-bottom: 12px;
+}
+
+.home-kitchen-add-cart-btn {
+  width: 100%;
+  padding: 10px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.home-kitchen-add-cart-btn:hover {
+  background: #388E3C;
+}
+
+/* Product Detail Styles */
+.product-detail {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.back-btn {
+  background: #f1f1f1;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  font-size: 1rem;
+  transition: background 0.3s;
+}
+
+.back-btn:hover {
+  background: #ddd;
+}
+
+.detail-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  background: white;
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.detail-image {
+  flex: 1;
+  min-width: 300px;
+  max-width: 500px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.detail-info {
+  flex: 1;
+  min-width: 300px;
+}
+
+.detail-info h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.detail-price {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #E53935;
+  margin-bottom: 15px;
+}
+
+.detail-info p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.detail-info ul {
+  margin-bottom: 25px;
+  padding-left: 20px;
+}
+
+.detail-info li {
+  margin-bottom: 8px;
+  color: #666;
+}
+
+.buttons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.add-to-cart-btn, .buy-now-btn {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: bold;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.add-to-cart-btn {
+  background: #FF9800;
+  color: white;
+}
+
+.add-to-cart-btn:hover {
+  background: #F57C00;
+  transform: translateY(-2px);
+}
+
+.buy-now-btn {
+  background: #4CAF50;
+  color: white;
+}
+
+.buy-now-btn:hover {
+  background: #388E3C;
+  transform: translateY(-2px);
+}
+
+/* Footer Styles */
+.footer {
+  background: #2C3E50;
+  color: white;
+  padding: 40px 20px 20px;
+  margin-top: 50px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer h3 {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  color: #ECF0F1;
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer li {
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.footer li:hover {
+  color: #3498DB;
+}
+
+.footer-note {
+  text-align: center;
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #34495E;
+  color: #BDC3C7;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .home-kitchen-banner-text h2 {
+    font-size: 2rem;
+  }
+  
+  .home-kitchen-banner-text p {
+    font-size: 1rem;
+  }
+  
+  .detail-container {
+    flex-direction: column;
+  }
+  
+  .detail-image {
+    width: 100%;
+    height: 300px;
+  }
+  
+  .buttons {
+    flex-direction: column;
+  }
+  
+  .add-to-cart-btn, .buy-now-btn {
+    width: 100%;
+  }
+  
+  .category-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .home-kitchen-banner {
+    height: 300px;
+  }
+  
+  .home-kitchen-banner-text h2 {
+    font-size: 1.5rem;
+  }
+  
+  .home-kitchen-product-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,115 @@
+/* --- Banner --- */
+.books-banner {
+  position: relative;
+  text-align: center;
+  margin-bottom: 40px;
+}
+.books-banner-img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.books-banner-text {
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+}
+.books-banner-text h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+.books-banner-btn {
+  margin-top: 12px;
+  padding: 10px 20px;
+  background: #febd69;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* --- Products --- */
+.books-products-section {
+  padding: 30px;
+}
+.books-section-title {
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+.books-product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+.books-product-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  text-align: center;
+  border-radius: 8px;
+  background: #fff;
+  transition: transform 0.2s;
+}
+.books-product-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.books-product-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+.books-product-price {
+  font-size: 16px;
+  font-weight: bold;
+  margin: 8px 0;
+}
+.books-add-cart-btn {
+  padding: 8px 15px;
+  background: #232f3e;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.books-add-cart-btn:hover {
+  background: #131921;
+}
+
+/* --- Footer --- */
+.footer {
+  background: #232f3e;
+  color: white;
+  padding: 30px 20px;
+  margin-top: 40px;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+  margin-bottom: 20px;
+}
+.footer-grid h3 {
+  margin-bottom: 10px;
+}
+.footer-grid ul {
+  list-style: none;
+  padding: 0;
+}
+.footer-grid li {
+  margin: 5px 0;
+  font-size: 14px;
+  cursor: pointer;
+}
+.footer-grid li:hover {
+  text-decoration: underline;
+}
+.footer-note {
+  text-align: center;
+  font-size: 14px;
+  margin-top: 20px;
+}

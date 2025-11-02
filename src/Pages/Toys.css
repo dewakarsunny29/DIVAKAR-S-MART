@@ -1,0 +1,374 @@
+/* src/pages/Toys.css */
+.toys-page {
+  min-height: 100vh;
+  background-color: #f9f9f9;
+}
+
+/* Banner Styles */
+.toys-banner {
+  display: flex;
+  align-items: center;
+  background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+  color: white;
+  padding: 40px 5%;
+}
+
+.toys-banner-content {
+  flex: 1;
+  padding-right: 30px;
+}
+
+.toys-banner-content h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.toys-banner-content p {
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+  opacity: 0.9;
+}
+
+.toys-banner-btn {
+  background-color: #ff9900;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.toys-banner-btn:hover {
+  background-color: #ffaa33;
+}
+
+.toys-banner-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.toys-banner-image img {
+  max-width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Products Section */
+.toys-products-section {
+  padding: 50px 5%;
+}
+
+.toys-section-title {
+  text-align: center;
+  font-size: 2.2rem;
+  margin-bottom: 40px;
+  color: #333;
+}
+
+.toys-product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.toys-product-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.toys-product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.toys-image-container {
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+}
+
+.toys-product-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s;
+}
+
+.toys-product-card:hover .toys-product-image {
+  transform: scale(1.05);
+}
+
+.toys-product-badge {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background-color: #ff9900;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.toys-product-info {
+  padding: 20px;
+}
+
+.toys-product-info h3 {
+  margin: 0 0 10px;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.toys-product-rating {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  color: #ffcc00;
+}
+
+.toys-rating-value {
+  margin-left: 8px;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.toys-product-price {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #2c3e50;
+  margin-bottom: 15px;
+}
+
+.toys-view-details-btn {
+  width: 100%;
+  background-color: #6a11cb;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.toys-view-details-btn:hover {
+  background-color: #2575fc;
+}
+
+/* Product Detail View */
+.toys-product-detail {
+  padding: 30px 5%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.toys-back-btn {
+  background: none;
+  border: none;
+  color: #6a11cb;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+}
+
+.toys-back-btn:hover {
+  color: #2575fc;
+}
+
+.toys-detail-container {
+  display: flex;
+  gap: 40px;
+  background: white;
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.toys-detail-image {
+  flex: 1;
+  max-width: 450px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.toys-detail-info {
+  flex: 1;
+}
+
+.toys-detail-info h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.toys-detail-price {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+.toys-detail-info p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.toys-specs-list {
+  list-style-type: none;
+  padding: 0;
+  margin-bottom: 30px;
+}
+
+.toys-specs-list li {
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+  color: #555;
+}
+
+.toys-specs-list li:before {
+  content: "✓";
+  color: #6a11cb;
+  margin-right: 10px;
+}
+
+.toys-detail-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.toys-add-to-cart-btn,
+.toys-buy-now-btn {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.toys-add-to-cart-btn {
+  background-color: #ff9900;
+  color: white;
+}
+
+.toys-add-to-cart-btn:hover {
+  background-color: #ffaa33;
+}
+
+.toys-buy-now-btn {
+  background-color: #6a11cb;
+  color: white;
+}
+
+.toys-buy-now-btn:hover {
+  background-color: #2575fc;
+}
+
+/* Footer Styles */
+.toys-footer {
+  background-color: #2c3e50;
+  color: white;
+  padding: 50px 5% 20px;
+}
+
+.toys-footer-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.toys-footer-section h3 {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  color: #ff9900;
+}
+
+.toys-footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.toys-footer-section li {
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.toys-footer-section li:hover {
+  color: #ff9900;
+}
+
+.toys-newsletter {
+  display: flex;
+  margin-top: 15px;
+}
+
+.toys-newsletter input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 4px 0 0 4px;
+}
+
+.toys-newsletter button {
+  background-color: #ff9900;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+}
+
+.toys-footer-bottom {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid #3c546c;
+  color: #aaa;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+  .toys-banner {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .toys-banner-content {
+    padding-right: 0;
+    margin-bottom: 30px;
+  }
+  
+  .toys-detail-container {
+    flex-direction: column;
+  }
+  
+  .toys-detail-image {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .toys-detail-buttons {
+    flex-direction: column;
+  }
+  
+  .toys-add-to-cart-btn,
+  .toys-buy-now-btn {
+    width: 100%;
+  }
+}
